@@ -1,0 +1,6 @@
+{
+  "name": "CAREERHUB",
+  "description": "Discover Opportunities. Build Your Future. Full-stack recruitment platform connecting candidates and recruiters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
